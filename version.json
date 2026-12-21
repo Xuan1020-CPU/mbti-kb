@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.21.1",
+  "version": "2026.12.21.2",
   "updatedAt": "2026-12-21",
-  "parts": 20,
-  "sha256": "f1c0ec51063787e6075f63dc98e986c8378aed9a39d3cd930563b588f03bea48",
+  "parts": 25,
+  "sha256": "ba2761c79ab709732fc819f595e83752a78ee342f3132ce55979dcd840bc0dda",
   "format": "gzip+base64, parts concatenated in order",
-  "note": "MBTI 16型人格测试应用在线知识源清单"
+  "note": "科学严谨性升级：12 条来源、9 个知识主题、A/T 为 16Personalities 扩展说明、补充信效度与科学争议数据"
 }
